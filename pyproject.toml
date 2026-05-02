@@ -1,0 +1,15 @@
+[project]
+name = "ComfyUI-OutputSuffix"
+version = "1.0.0"
+description = "Append per-instance suffix to filename_prefix so multiple ComfyUI processes can share one output directory without SaveImage counter races."
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/svilendotorg/ComfyUI-OutputSuffix"
+
+[tool.comfy]
+PublisherId = "svilendotorg"
+DisplayName = "Output Suffix"
+Icon = ""
